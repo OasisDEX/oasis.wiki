@@ -1,6 +1,6 @@
 **Warning! Maker Market is undergoing alpha testing: Proceed at your own risk, and use only small amounts of ETH and MKR.**
 
-The Maker Market dapp can be accessed via http://makerdao.github.io/maker-market/
+The Maker Market dapp can be accessed via http://mkr.market/
 
 Please report any issues on https://github.com/MakerDAO/maker-market/issues
 
