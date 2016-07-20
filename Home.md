@@ -31,9 +31,13 @@ aren't properly set.
 
 # Contract
 
-The MakerOTC `SimpleMarket` contract is deployed on both the Ethereum mainnet as well as the "morden" testnet. You can click on the contract address to
+The MakerOTC contract is deployed on both the Ethereum mainnet as well as the "morden" testnet. You can click on the contract address to
 inspect the contract on the EtherScan.io blockchain explorer. Note that you shouldn't send any funds to the contract address directly (they will be rejected).
 If you want to allow the MakerOTC to access your funds, please read below under [Allowance](#allowance).
+
+# Expiring Market
+
+The MakerOTC `ExpiringMarket` contract has a limited lifetime after which no new orders can be created or existing orders accepted; also if the market is closed anyone can cancel existing orders. This is a security precaution that will allow the market to be frequently upgraded and prevents stale assets to be locked into legacy market contracts.
 
 # Account
 
