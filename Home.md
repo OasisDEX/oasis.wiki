@@ -13,7 +13,7 @@ The "Simple Market" implementation doesn't have a matching engine, but someone c
 
 # Network
 
-The Maker Market dapp can be accessed via httsp://mkr.market/
+The Maker Market dapp can be accessed via https://mkr.market/
 
 You'll need to run an Ethereum client, such as Mist or MetaMask.
 
