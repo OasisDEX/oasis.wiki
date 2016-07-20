@@ -1,6 +1,6 @@
 **Warning! Maker Market is undergoing alpha testing: Proceed at your own risk, and use only small amounts of ETH and MKR.**
 
-The Maker Market dapp can be accessed via http://mkr.market/
+The Maker Market dapp can be accessed via https://mkr.market/
 
 Please report any issues on https://github.com/MakerDAO/maker-market/issues
 
@@ -13,45 +13,18 @@ The "Simple Market" implementation doesn't have a matching engine, but someone c
 
 # Network
 
-The Maker Market dapp can be accessed via http://makerdao.github.io/maker-market/
+The Maker Market dapp can be accessed via httsp://mkr.market/
 
-You'll need to run a local Ethereum client, such as `geth`. In the future the dapp can be accessed directly from within Mist, MetaMask and whatever
-(light) clients Consensys and EthCore will come up with.
+You'll need to run an Ethereum client, such as Mist or MetaMask.
 
-The Maker Market `SimpleMarket` contract is deployed on both the Ethereum mainnet as well as the "morden" testnet. The Dapp user interface will automatically
-detect the network that your client is connected to and access the right contract address accordingly.
-
-You can start the `geth` client as following, to allow Maker Market to connect to the Ethereum main blockchain:
-
-```
-geth --rpc --rpccorsdomain http://makerdao.github.io
-```
-
-This will open up the JSONRPC interface (on the default port and interface http://localhost:8545/), and allow Cross-Origin Resource Sharing (CORS) by the
-Dapp to connect to your local Ethereum client. If you don't want to allow this, you could [checkout the repository](https://github.com/MakerDAO/maker-market)
-and run the frontend locally instead.
-
-If you want to access the Ethereum "morden" testnet, you should add the `--testnet` argument to the `geth` executable call:
-
-```
-geth --rpc --rpccorsdomain http://makerdao.github.io --testnet
-```
-
-### Unlocking
-
-By default all accounts will be locked, meaning that you can access the Maker Maket orderbook in a read-only fashion. If you want to be able to make a
-transaction, then you should ensure that your account(s) is/are unlocked. There are a couple ways to do so; simply from the command line by adding the
-`--unlock 0xYourAccountAddress` as commandline argument, obviously replacing `0xYourAccountAddress` with your actual address. This will prompt you for
-a password after which this account is locked and transactions from it can be sent. Alternatively you can connect to the `geth` process and [unlock the
-account from the Javascript Console](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console#personalunlockaccount)
+The Maker Market `SimpleMarket` contract is deployed on both the Ethereum mainnet as well as the "morden" testnet. The Dapp user interface will automatically detect the network that your client is connected to and access the right contract address accordingly.
 
 ### Network status
 
-Once loaded the MakerOTC dapp will check that your blockchain is fully synchronized and the Maker Market `SimpleMarket` contract can be found; if not you'll
-get a warning or error message:
+Once loaded the Maker Market dapp will check that your blockchain is fully synchronized and the Maker Market `SimpleMarket` contract can be found; if not you'll get a warning or error message:
 
 - *no ethereum found* - the local Ethereum node couldn't be accessed. Either it is not running, the RPC interface is disabled or the CORS headers
-aren't properly set. Please review the above instructions.
+aren't properly set.
 - *out of sync, waiting for synchronization* - your blockchain is not recent, we are connected to your client but it hasn't started synchronizing yet.
 - *syncing 50%* - the blockchain synchronization is in process, this might take a while; check the percentage indication.
 - *ready* - you are connected to the network and your blockchain is up to date.
