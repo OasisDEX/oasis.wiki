@@ -88,7 +88,13 @@ To place a new market order you can enter the type (buy/sell), the quote currenc
 automatically. Be aware that an order created this way will NOT match against any open orders in the order book; if you want that you'll have to select
 them from the orderbook instead of creating a new order.
 
-# ETH Tokens
+# W-ETH (Wrapped Ether Tokens)
 
 To be able to trade ETH, you first have to deposit it into the [EIP-20 standard token](https://github.com/ethereum/EIPs/issues/20) compliant ETH Token
 contract. You can deposit and withdraw from it and your ETH account using this form.
+
+# W-GNT (Wrapped GNT Tokens)
+
+To be able to trade GNT, you first have to deposit it into the [GNT Token
+wrapper](https://github.com/makerdao/token-wrapper). You can deposit and withdraw from 
+it and your GNT account using this form.
