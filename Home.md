@@ -17,7 +17,7 @@ The Maker Market dapp can be accessed via https://mkr.market/
 
 You'll need to run an Ethereum client, such as Mist or MetaMask.
 
-The Maker Market `SimpleMarket` contract is deployed on both the Ethereum mainnet as well as the "morden" testnet. The Dapp user interface will automatically detect the network that your client is connected to and access the right contract address accordingly.
+The Maker Market `SimpleMarket` contract is deployed on both the Ethereum mainnet as well as the "ropsten" testnet. The Dapp user interface will automatically detect the network that your client is connected to and access the right contract address accordingly.
 
 ### Network status
 
@@ -31,7 +31,7 @@ aren't properly set.
 
 # Contract
 
-The MakerOTC contract is deployed on both the Ethereum mainnet as well as the "morden" testnet. You can click on the contract address to
+The MakerOTC contract is deployed on both the Ethereum mainnet as well as the "ropsten" testnet. You can click on the contract address to
 inspect the contract on the EtherScan.io blockchain explorer. Note that you shouldn't send any funds to the contract address directly (they will be rejected).
 If you want to allow the MakerOTC to access your funds, please read below under [Allowance](#allowance).
 
