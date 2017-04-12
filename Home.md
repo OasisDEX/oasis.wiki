@@ -31,7 +31,7 @@ aren't properly set.
 
 # Contract
 
-The MakerOTC contract is deployed on both the Ethereum mainnet as well as the "ropsten" testnet. You can click on the contract address to
+The MakerOTC contract is deployed on the Ethereum mainnet as well as on both test networks "ropsten" and "kovan". You can click on the contract address to
 inspect the contract on the EtherScan.io blockchain explorer. Note that you shouldn't send any funds to the contract address directly (they will be rejected).
 If you want to allow the MakerOTC to access your funds, please read below under [Allowance](#allowance).
 
@@ -54,7 +54,7 @@ amount directly to trade with. To do so you would have to first deposit it into 
 # Tokens
 
 MakerOTC can trade any tokens that are 1) following the [EIP-20 token standard](https://github.com/ethereum/EIPs/issues/20) and are 2) registered in the
-Maker registry. Currently those are the MKR, ETH and DAI tokens.
+Maker registry. Currently those are the ETH, MKR, DGD, REP, ICN, 1ST, SNGLS, VSL, PLU, MLN  and DAI tokens.
 
 # Allowance
 
