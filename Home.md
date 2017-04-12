@@ -1,4 +1,4 @@
-**Warning! Oasis is undergoing alpha testing: Proceed at your own risk, and use only small amounts of ETH and MKR.**
+**Warning! Oasis is undergoing alpha testing: Proceed at your own risk, and use only small amounts of tokens.**
 
 The Oasis dapp can be accessed via https://oasisdex.com/
 
