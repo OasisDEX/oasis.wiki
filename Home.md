@@ -1,27 +1,27 @@
-**Warning! Maker Market is undergoing alpha testing: Proceed at your own risk, and use only small amounts of ETH and MKR.**
+**Warning! Oasis is undergoing alpha testing: Proceed at your own risk, and use only small amounts of ETH and MKR.**
 
-The Maker Market dapp can be accessed via https://mkr.market/
+The Oasis dapp can be accessed via https://oasisdex.com/
 
-Please report any issues on https://github.com/MakerDAO/maker-market/issues
+Please report any issues on https://github.com/OasisDEX/oasis/issues
 
 # Overview
 
-Maker Market is a simple on-chain market for all token assets in the Maker registry; MKR, DAI, ETH and more to follow.
+Oasis is a simple on-chain market for all token assets in the Maker registry; MKR, DAI, ETH and more to follow.
 It aims to handle the backbone of trade and exchange by focusing on being good for large orders, which needs stuff like custom logic and high security,
 but it can also work as a regular exchange if it has a good GUI that handles the order search and does a human-friendly display of the markets.
 The "Simple Market" implementation doesn't have a matching engine, but someone could of course write a layer on top of it that provides such an engine.
 
 # Network
 
-The Maker Market dapp can be accessed via https://mkr.market/
+The Oasis dapp can be accessed via https://oasisdex.com/
 
-You'll need to run an Ethereum client, such as Mist or MetaMask.
+You'll need to run an Ethereum client, such as Mist, MetaMask or Parity Browser.
 
-The Maker Market `SimpleMarket` contract is deployed on both the Ethereum mainnet as well as the "ropsten" testnet. The Dapp user interface will automatically detect the network that your client is connected to and access the right contract address accordingly.
+The Oasis `SimpleMarket` contract is deployed on the Ethereum mainnet as well as on both test networks "ropsten" and "kovan". The Dapp user interface will automatically detect the network that your client is connected to and access the right contract address accordingly.
 
 ### Network status
 
-Once loaded the Maker Market dapp will check that your blockchain is fully synchronized and the Maker Market `SimpleMarket` contract can be found; if not you'll get a warning or error message:
+Once loaded the Oasis dapp will check that your blockchain is fully synchronized and the Oasis `SimpleMarket` contract can be found; if not you'll get a warning or error message:
 
 - *no ethereum found* - the local Ethereum node couldn't be accessed. Either it is not running, the RPC interface is disabled or the CORS headers
 aren't properly set.
